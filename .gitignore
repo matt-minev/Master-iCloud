@@ -1,0 +1,6 @@
+.theos/
+packages/
+obj/
+*.dylib
+tests/build/
+.DS_Store
