@@ -91,8 +91,8 @@ A dylib that reimplements iCloud on the device. The app keeps working and keeps 
 Requires [Theos](https://theos.dev) with the iPhoneOS 16.5 SDK in `$THEOS/sdks`.
 
 ```sh
-git clone https://github.com/matt-minev/MasteriCloud.git
-cd MasteriCloud
+git clone https://github.com/matt-minev/Master-iCloud.git
+cd Master-iCloud
 make dylib        # -> MasteriCloud.dylib
 ```
 
